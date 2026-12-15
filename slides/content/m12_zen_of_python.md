@@ -6,7 +6,7 @@
 
 <div class="fragment">
 
-If you ever need help, type `help` - use the [resources mentioned in the beginning](#-literature) - or, ask Google.
+If you need help, type `help` - use the [resources from the beginning](#-literature) - or, ask your agent or search the web.
 
 ```py
 help(sorted)

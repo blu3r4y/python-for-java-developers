@@ -110,7 +110,7 @@ Learn more at [docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-f
 
 filename = "m06_file_io.txt"
 
-with open(filename, "w+") as f:
+with open(filename, "w") as f:
     f.write("Hello\n")
     f.write("File!\n")
 
@@ -124,7 +124,8 @@ with open(filename, "r") as f:
 ### What do we notice here?
 
 - The default file mode is `r` for reading - use `w` for writing, `w+` for reading and writing \*
-- The default encoding is `ascii`, use the `encoding="utf-8"` [**keyword argument**](https://docs.python.org/3/glossary.html#term-argument) otherwise
+- Older Pythons use the platform's encoding, prefer the `encoding="utf-8"` [**keyword argument**](https://docs.python.org/3/glossary.html#term-argument)
+- `with` closes the file automatically, like try-with-resources in Java
 
 <small>\* Read about possible modes at [gto76.github.io/python-cheatsheet/#open](https://gto76.github.io/python-cheatsheet/#open).</small>
 

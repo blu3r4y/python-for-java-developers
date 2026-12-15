@@ -40,7 +40,7 @@ The `__main__` condition that you write, will only evaluate to `True` when that 
 # ./python/m10_multiple_scripts/main.py#L5-L6
 
 if __name__ == "__main__":
-    print("This will only run if you specifically started the interpretor on this file.")
+    print("This will only run if you specifically started the interpreter on this file.")
 ```
 
 With that, you mainly differentiate if a script is run directly, or being imported.  
@@ -99,7 +99,7 @@ You run modules when your code consists of multiple files.
 python -m user.app
 ```
 
-When you run a module, your root package is loaded into the [**import path**](https://docs.python.org/3/glossary.html#term-import-path) of the interpreter.  
+When you run a module with `-m`, the current directory (your project root) is added to the [**import path**](https://docs.python.org/3/glossary.html#term-import-path).  
 Thus, on each `import` statement you write, packages and modules will be found and imported.
 
 </div>

@@ -1,4 +1,4 @@
-# we use function from this built-in package
+# we use functions from this built-in module
 import math
 
 print("sqrt(16) =", math.sqrt(16))

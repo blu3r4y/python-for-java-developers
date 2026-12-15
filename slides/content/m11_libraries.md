@@ -14,7 +14,7 @@ Don't re-invent the wheel for various tasks, have a look at what packages exist 
 - `sympy` - symbolic mathematics
 - `networkx` - graphs and networks
 - `requests` - network requests, download files
-- `tkinter` & `pyqt` - graphical user interfaces
+- `pyqt` - graphical user interfaces
 
 💡 **Install new packages with `pip`** (or with `uv add <package-name>` in a uv project)
 
@@ -59,7 +59,7 @@ plt.show()
 import pandas as pd
 
 # quickly read a csv file
-df = pd.read_csv("https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data")
+df = pd.read_csv("https://archive.ics.uci.edu/ml/machine-learning-databases/iris/iris.data", header=None)
 print(df)
 
 ```

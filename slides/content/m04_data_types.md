@@ -36,10 +36,10 @@ x = True
 
 ## Numeric Types 1/4
 
-There are only exist the three numeric types `float` / `int` / `complex` in Python.
+There only exist the three numeric types `float` / `int` / `complex` in Python.
 
-- `float` types in Python ➡ are equal to `double` types in Java \*
-- There are NO `short` / `int` / `long` / "`float`" / `double` types in Python
+- `int` in Python ➡ replaces `byte` / `short` / `int` / `long` in Java
+- `float` in Python ➡ replaces `float` / `double` in Java, and is always a `double` \*
 
 ```py
 my_int = 5
@@ -48,7 +48,7 @@ my_complex = 1 + 2j
 
 # there are also some useful ways to write numbers
 speed_of_light = 299_792_458
-us_national_debt = 28.9e+12
+avogadro_constant = 6.022e+23
 ascii_symbol = 0x3f
 input_bitmask = 0b1011_1001
 ```
@@ -94,8 +94,8 @@ print("x - y =", x - y)                  # subtraction
 print("x * y =", x * y)                  # multiplication
 
 print("x / y =", x / y)                  # normal division
-print("x // y =", x // y)                # integer division
-print("x % y =", x % y)                  # modulo
+print("x // y =", x // y)                # integer division (rounds down, Java truncates)
+print("x % y =", x % y)                  # modulo (takes the sign of y, Java of x)
 
 print("abs(y) =", abs(y))
 print("int(x) =", int(x))                # convert to integer
@@ -116,7 +116,7 @@ Find them all at [docs.python.org/3/library/math.html](https://docs.python.org/3
 ```py
 # ./python/m04_mathematical_functions.py
 
-# we use function from this built-in package
+# we use functions from this built-in module
 import math
 
 print("sqrt(16) =", math.sqrt(16))

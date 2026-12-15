@@ -16,5 +16,5 @@ grades["electronics"] = 4  # add a new element
 if "math" in grades:
     del grades["math"]
 
-grades.keys()              # get all the keys as a list
-grades.values()            # get all the values as a list
+grades.keys()              # get all the keys
+grades.values()            # get all the values

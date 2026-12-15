@@ -141,7 +141,7 @@ area(b=5, a=2)
 </div>
 <div class="fragment">
 
-You can specify default values for arguments.
+You can specify default values for arguments. \*
 
 ```py
 # ./python/m08_function_differences.py#L1-L12
@@ -159,6 +159,8 @@ function_with_default_args(1, 2, factor=10)
 # > Hello Mario, your result is 2.4
 # > Hello Unknown User, your result is 20
 ```
+
+<small>\* Default values are created only once - never use a mutable default like `[]`, use `None` instead.</small>
 
 </div>
 
@@ -199,4 +201,4 @@ print("area", a)
   _("functions are first-class-citizens in Python")_
 - You can use **[`*args` and `**kwargs`](https://docs.python.org/3/glossary.html#term-parameter)** to work with almost arbitrary input parameters, which you already did use in the `print()` function for example
 
-Learn more about funtions at [docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions](https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions).
+Learn more about functions at [docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions](https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions).

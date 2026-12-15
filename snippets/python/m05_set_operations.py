@@ -1,4 +1,4 @@
-numbers = {1, 1, 2, 3, 5}  # notice how the '1' is only appended once after all
+numbers = {1, 1, 2, 3, 5}  # notice how the '1' is only added once after all
 
 numbers.add(7)             # add new elements
 numbers.add(1)             # add elements that already exist (no effect)

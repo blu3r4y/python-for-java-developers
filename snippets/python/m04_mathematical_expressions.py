@@ -6,8 +6,8 @@ print("x - y =", x - y)                  # subtraction
 print("x * y =", x * y)                  # multiplication
 
 print("x / y =", x / y)                  # normal division
-print("x // y =", x // y)                # integer division
-print("x % y =", x % y)                  # modulo
+print("x // y =", x // y)                # integer division (rounds down, Java truncates)
+print("x % y =", x % y)                  # modulo (takes the sign of y, Java of x)
 
 print("abs(y) =", abs(y))
 print("int(x) =", int(x))                # convert to integer

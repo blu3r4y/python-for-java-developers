@@ -9,18 +9,21 @@
 <div class="sidebyside">
 
 ```java
-// ./java/M07_BasicControlFlow.java#L3-L14
+// ./java/M07_BasicControlFlow.java#L3-L17
 
 int x = 0;
 
 switch (x) {
-    case 0 ->
+    case 0:
         System.out.println("The value is 0");
-    case 1 ->
+        break;
+    case 1:
         System.out.println("The value is 1");
-    case 2 ->
+        break;
+    case 2:
         System.out.println("The value is 2");
-    default ->
+        break;
+    default:
         System.out.println("The value is something else");
 }
 ```
@@ -30,15 +33,14 @@ switch (x) {
 
 x = 0
 
-match x:
-    case 0:
-        print("The value is 0")
-    case 1:
-        print("The value is 1")
-    case 2:
-        print("The value is 2")
-    case _:
-        print("The value is something else")
+if x == 0:
+    print("The value is 0")
+elif x == 1:
+    print("The value is 1")
+elif x == 2:
+    print("The value is 2")
+else:
+    print("The value is something else")
 
 ```
 
@@ -48,9 +50,9 @@ match x:
 
 ### What do we notice here?
 
-- Python uses `match` / `case` like Java's arrow-style `switch`
-- `case _` matches anything, like `default` in Java
-- Simple checks are often still written as a cascade of `if` / `elif` / `else` statements
+- Python has no `switch` statement, you have to make a cascade of `if` / `elif` / `else` statements \*
+
+<small>\* Python 3.10 added `match` / `case`, but that is structural pattern matching, not a plain `switch`.</small>
 
 </div>
 
@@ -81,7 +83,7 @@ System.out.println("The digit sum is " + digitSum);
 ```py
 # ./python/m07_sum_of_all_digits.py
 
-n = int(input('Enter a number: '))
+n = int(input("Enter a number: "))
 
 digit_sum = 0
 
@@ -89,7 +91,7 @@ while n > 0:
     digit_sum += n % 10
     n = n // 10
 
-print("The digit sum is ", digit_sum)
+print("The digit sum is", digit_sum)
 
 ```
 
@@ -103,8 +105,10 @@ print("The digit sum is ", digit_sum)
 - The `while` loop also exists in Python
 - We use an explicit integer division `//` in Python, but use a normal division `/` in Java
 
+We can check this with `assert` \*
+
 ```py
-# unlike Java, a division will alwasy give you a float data type
+# unlike Java, a division will always give you a float data type
 assert 5 / 2 == 2.5
 
 # unless you want an explicit integer division
@@ -147,7 +151,7 @@ for name in names:
 
 ### What do we notice here?
 
-- Iteration over a list of elements is quite similar in Java and python
+- Iteration over a list of elements is quite similar in Java and Python
 
 </div>
 
@@ -190,12 +194,12 @@ for i in range(5, 8):
 </div>
 <div class="fragment">
 
-💡 **Actually, `range()` will give you an [iterator](https://docs.python.org/3/glossary.html#term-iterator)!**
+💡 **Actually, `range()` will give you a lazy [sequence](https://docs.python.org/3/glossary.html#term-sequence), not a list!**
 
 If you really want the numbers in a list, you have to convert the result.
 
 ```py
-# iterators only allow getting the next element with next()
+# a range computes its numbers on demand
 range(5, 8)
 
 # lists allow arbitrary access by index
@@ -259,12 +263,12 @@ numbers[:-1]   # all except the last item   > [10, 11, 12, 13, 14, 15, 16, 17, 1
 numbers[-2:]   # the last two items         > [19, 20]
 
 numbers[::2]   # every 2nd item             > [10, 12, 14, 16, 18, 20]
-numbers[1::2]  # every 2nd, but start at 2  > [11, 13, 15, 17, 19]
+numbers[1::2]  # every 2nd, from 2nd item   > [11, 13, 15, 17, 19]
 ```
 
 <div class="fragment">
 
-This also works with strings because they are just a list of characters.
+This also works with strings because they are sequences of characters, too.
 
 ```py
 # ./python/m07_sequence_slicing.py#L17-L20

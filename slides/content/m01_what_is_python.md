@@ -11,7 +11,7 @@ Python is a **mature, general-purpose, object-oriented, dynamically-typed** prog
 - released in 1991, four years before Java
 - dominant in machine learning, statistics, and data analytics
 - popular alternative to MATLAB or Octave
-- gaining in popularity year after year
+- has overtaken Java in popularity
 
 ![Python Popularity](images/python-popularity.png) <!-- .element style="height: 15em;" -->
 
@@ -27,7 +27,7 @@ Python is a **mature, general-purpose, object-oriented, dynamically-typed** prog
 
 ### Differences
 
-- **dynamically-typed**, and not strongly-typed  
+- **dynamically-typed**, and not statically-typed  
   _("type checks will only happen at runtime")_
 - **interpreted with [CPython](https://github.com/python/cpython)**, and not just-in-time compiled with a JVM  
   _("more flexibility, but slower execution times")_

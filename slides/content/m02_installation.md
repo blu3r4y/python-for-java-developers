@@ -14,7 +14,7 @@ Go to [python.org](https://www.python.org/) and install the latest version of Py
 - `pip` is the standard package manager for Python, pulling packages from [pypi.org](https://pypi.org/)
 - `uv` does both in one go, e.g. `uv init`, then `uv add numpy` and `uv run main.py`
 
-The most popular IDEs are [IntelliJ PyCharm](https://www.jetbrains.com/pycharm/) or [Visual Studio Code](https://code.visualstudio.com/).
+The most popular IDEs are [PyCharm](https://www.jetbrains.com/pycharm/) or [Visual Studio Code](https://code.visualstudio.com/).
 
 <div class="fragment">
 
@@ -36,7 +36,7 @@ Notebooks let you mix code and documentation, usually for prototyping or documen
 
 ### Installation
 
-**Jupyter Notebooks** are the "classic" notebooks and **Jupyter Labs** is the new IDE-like successor of them.
+**Jupyter Notebook** is the simple, document-centric interface and **JupyterLab** is the IDE-like one.
 
 ```sh
 pip install jupyter jupyterlab
@@ -54,7 +54,7 @@ You may want to open `*.ipynb` notebook files directly within [VS Code](https://
 Alternatively, you can start a stand-alone instance in the browser from the command line.
 
 ```sh
-python -m juypter notebook [--notebook-dir <path>]
+python -m jupyter notebook [--notebook-dir <path>]
 python -m jupyter lab [--notebook-dir <path>]
 ```
 

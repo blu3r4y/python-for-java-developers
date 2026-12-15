@@ -70,8 +70,8 @@ merged = [1, 2, 3] + [4, 5, 6]
 
 ## Tuples 1/2
 
-Tuples hold two or more objects together in an efficient manner. They have NO direct equivalent in Java.
-Use them to group together small number of elements, e.g., when returning multiple values from a method.
+Tuples hold a fixed number of objects together in an efficient manner. They have NO direct equivalent in Java.
+Use them to group together a small number of elements, e.g., when returning multiple values from a method.
 
 ```py
 pair = ("Jonas", 12)  # create a tuple
@@ -109,7 +109,7 @@ tuple(letters)
 
 ## Tuples 2/2: Collection Destructuring
 
-**Destructuring** helps you to quickly retrieve elements from list-like types in Python.
+**Destructuring** (called _unpacking_ in Python) helps you to quickly retrieve elements from list-like types in Python.
 
 ```py [|3-6|9-14|17-22|]
 # ./python/m05_destructuring.py
@@ -172,8 +172,8 @@ grades["electronics"] = 4  # add a new element
 if "math" in grades:
     del grades["math"]
 
-grades.keys()              # get all the keys as a list
-grades.values()            # get all the values as a list
+grades.keys()              # get all the keys
+grades.values()            # get all the values
 
 ```
 
@@ -186,7 +186,7 @@ Sets hold multiple elements, without duplicates, but also without order.
 ```py [|3|5-6|8|10-12|]
 # ./python/m05_set_operations.py#L1-L10
 
-numbers = {1, 1, 2, 3, 5}  # notice how the '1' is only appended once after all
+numbers = {1, 1, 2, 3, 5}  # notice how the '1' is only added once after all
 
 numbers.add(7)             # add new elements
 numbers.add(1)             # add elements that already exist (no effect)
@@ -207,7 +207,7 @@ if 2 in numbers:
 # 💥 TypeError: 'set' object is not subscriptable
 ```
 
-You must iterate over them or convert the set to a list with `list(elements)`
+You must iterate over them or convert the set to a list with `list(numbers)`
 
 ```py
 # ./python/m05_set_operations.py#L12-L14

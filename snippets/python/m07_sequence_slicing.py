@@ -11,9 +11,9 @@ numbers[:-1]   # all except the last item   > [10, 11, 12, 13, 14, 15, 16, 17, 1
 numbers[-2:]   # the last two items         > [19, 20]
 
 numbers[::2]   # every 2nd item             > [10, 12, 14, 16, 18, 20]
-numbers[1::2]  # every 2nd, but start at 2  > [11, 13, 15, 17, 19]
+numbers[1::2]  # every 2nd, from 2nd item   > [11, 13, 15, 17, 19]
 
-# this also works with strings (which are just arrays of characters)
+# this also works with strings (which are sequences of characters)
 name = "Hello World"
 name[1:-1]
 

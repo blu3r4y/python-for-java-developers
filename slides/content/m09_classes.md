@@ -91,7 +91,7 @@ if __name__ == "__main__":
 
 - There is only one **constructor** that is called `__init__` with a mandatory `self` parameter
 - Python does not support constructor overloading or **method overloading**
-- We don't explicitly define the **class properties** `first_name` and `last_name`,  
+- We don't explicitly define the **instance attributes** `first_name` and `last_name`,  
   but you create them on-the-fly in the constructor or elsewhere
 
 </div>
@@ -99,8 +99,9 @@ if __name__ == "__main__":
 
 #### Functions and methods
 
-- What makes a function a method is only governed by the explicit `self` parameter
-- You must always use `self.` if you want to access class properties
+- A method is just a function defined inside a class
+- The instance is passed explicitly as the first parameter, by convention named `self`
+- You must always use `self.` if you want to access instance attributes
 - There are no access modifiers and there is also no `final` in Python
 
 </div>
@@ -109,7 +110,7 @@ if __name__ == "__main__":
 #### Static methods
 
 - A **static method** needs the `@staticmethod` [**decorator**](https://docs.python.org/3/glossary.html#term-decorator) and omits the `self` parameter
-- A static method just means that it won't access any class properties
+- A static method just means that it won't access any instance attributes
 
 </div>
 <div class="fragment">
@@ -210,7 +211,7 @@ for shape in shapes:
 
 ### What do we notice here?
 
-- There is no `interface` type in Python, instead we use a normal `class` and inhert from it
+- There is no `interface` type in Python, instead we use a normal `class` and inherit from it
 - Methods are overridden without an explicit annotation - they are always replaced
 - No type checks are enforced by Python, try removing `Shape` or renaming the `area()` method ...
 
@@ -250,11 +251,12 @@ for shape in shapes:
 
 <div class="fragment">
 
-### But, how can I have a "real" interfaces and inheritance in Python?
+### But, how can I have "real" interfaces and inheritance in Python?
 
 - Use abstract classes via the [**`abc` module**](https://docs.python.org/3/library/abc.html)
+- Use structural interfaces via [**`typing.Protocol`**](https://docs.python.org/3/library/typing.html#typing.Protocol), checked by static type checkers
 - Learn more about formal interfaces at [realpython.com/python-interface](https://realpython.com/python-interface/)
 
 </div>
 
-<small>\* Look into [**type hints**](https://docs.python.org/3/library/typing.html) to have better type-checking at runtime and even before you run your code.</small>
+<small>\* Look into [**type hints**](https://docs.python.org/3/library/typing.html) and a static type checker (e.g. mypy, pyright) to catch such errors before you run your code.</small>
