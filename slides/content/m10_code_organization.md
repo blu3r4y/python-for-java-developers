@@ -71,7 +71,7 @@ You should structure your code into [**packages**](https://docs.python.org/3/glo
 ```text
 .
 ├── README.md          <-- brief description
-├── requirements.txt   <-- list of dependencies (list package names and versions)
+├── requirements.txt   <-- list of dependencies (uv projects use 'pyproject.toml')
 ├── graphics
 │   ├── __init__.py
 │   └── parabola.py

@@ -16,7 +16,7 @@ Don't re-invent the wheel for various tasks, have a look at what packages exist 
 - `requests` - network requests, download files
 - `tkinter` & `pyqt` - graphical user interfaces
 
-💡 **Install new packages with `pip`**
+💡 **Install new packages with `pip`** (or with `uv add <package-name>` in a uv project)
 
 ```sh
 python -m pip install <package-name>
