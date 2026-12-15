@@ -36,6 +36,7 @@
 The online resources have a little bit more content than today's session:
 
 - More on Collections: Dictionaries and Sets
+- More on Classes: Static Methods, Interfaces, and Duck-Typing
 - String Concatenation & Function Passing Behavior
 
 </div>

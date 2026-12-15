@@ -14,8 +14,11 @@ class Passenger {
     void display() {
         Out.println(firstName + " " + lastName);
     }
+}
 
-    static Passenger fromInput() {
+class PassengersProgram {
+
+    static Passenger createPassengerFromInput() {
         Out.print("Enter first name: ");
         String firstName = In.readLine();
         Out.print("Enter last name: ");
@@ -23,13 +26,10 @@ class Passenger {
 
         return new Passenger(firstName, lastName);
     }
-}
-
-class PassengersProgram {
 
     public static void main(String[] args) {
         Passenger lisa = new Passenger("Lisa", "Ha");
-        Passenger user = Passenger.fromInput();
+        Passenger user = createPassengerFromInput();
 
         lisa.display();
         user.display();
