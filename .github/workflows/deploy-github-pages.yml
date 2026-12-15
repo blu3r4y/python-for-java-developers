@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  pull_request:
 
 jobs:
   build-slides:
@@ -11,18 +12,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: Setup node environment
-        uses: actions/setup-node@v3
+        uses: actions/setup-node@v7
         with:
-          node-version: "18"
-      - name: Cache npm environment
-        uses: actions/cache@v3
-        with:
-          path: ~/.npm
-          key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
-          restore-keys: |
-            ${{ runner.os }}-node-
+          node-version: "26"
+          cache: npm
       - name: Install dependencies
         run: npm ci
       - name: Verify that snippets were embedded
@@ -30,7 +25,7 @@ jobs:
       - name: Build slides
         run: npm run build
       - name: Upload slides artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: slides
           path: ./slides/dist
@@ -38,37 +33,44 @@ jobs:
     name: "Build excerpt"
     runs-on: ubuntu-latest
     container:
-      image: docker://pandoc/core:2.19.2
+      image: docker://pandoc/core:3.14
       options: --entrypoint=/bin/sh
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
-      - name: Create output directory
-        run: mkdir -p ./slides/dist
+        uses: actions/checkout@v7
       - name: Build excerpt
         run: ./excerpt.sh
         working-directory: slides
       - name: Upload excerpt artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: excerpt
           path: ./slides/dist/excerpt.html
   deploy:
     name: "Deploy to GitHub pages"
-    if: always()
+    if: always() && github.ref == 'refs/heads/main'
     needs: [build-slides, build-excerpt]
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     steps:
       - name: Create artifact download directory
         run: mkdir -p ./dist
       - name: Download slides artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         continue-on-error: true
         with:
           name: slides
           path: ./dist
       - name: Download excerpt artifact
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         continue-on-error: true
         with:
           name: excerpt
@@ -80,9 +82,10 @@ jobs:
           else
               exit 0
           fi
-      - name: Deploy to GitHub Pages
-        uses: peaceiris/actions-gh-pages@v3
+      - name: Upload pages artifact
+        uses: actions/upload-pages-artifact@v5
         with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          force_orphan: true
+          path: ./dist
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

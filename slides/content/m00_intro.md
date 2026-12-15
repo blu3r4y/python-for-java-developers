@@ -16,18 +16,18 @@
 
 ## Agenda
 
-- [What is Python?](#-what-is-python)
-- [Installation](#-installation)
-- [Syntax Primer](#-syntax-primer)
-- [Data Types](#-data-types)
-- [Collections](#-collections)
-- [Input and Output](#-input-and-output)
-- [Examples](#-examples)
-- [Functions](#-functions)
-- [Classes](#-classes)
-- [Code Organization](#-code-organization)
-- [Libraries](#-libraries)
-- [Zen of Python](#-zen-of-python)
+- [What is Python?](#snake-what-is-python)
+- [Installation](#snake-installation)
+- [Syntax Primer](#snake-syntax-primer)
+- [Data Types](#snake-data-types)
+- [Collections](#snake-collections)
+- [Input and Output](#snake-input-and-output)
+- [Examples](#snake-examples)
+- [Functions](#snake-functions)
+- [Classes](#snake-classes)
+- [Code Organization](#snake-code-organization)
+- [Libraries](#snake-libraries)
+- [Zen of Python](#snake-zen-of-python)
 
 ---
 

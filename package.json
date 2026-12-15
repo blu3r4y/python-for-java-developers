@@ -1,13 +1,14 @@
 {
   "name": "python-for-java-developers",
   "version": "1.0.1",
+  "type": "module",
   "description": "If you are a Java developer and want to get a quick glance at Python, this course is for you",
   "scripts": {
     "dev": "vite --open",
     "build": "vite build",
     "serve": "vite preview --open",
-    "embed": "embedme ./slides/content/*.md --source-root ./snippets/",
-    "embed-verify": "embedme --verify ./slides/content/*.md --source-root ./snippets/"
+    "embed": "node slides/embed.mjs",
+    "embed-verify": "node slides/embed.mjs --verify"
   },
   "repository": {
     "type": "git",
@@ -25,11 +26,10 @@
   },
   "homepage": "https://github.com/blu3r4y/python-for-java-developers#readme",
   "devDependencies": {
-    "embedme": "github:blu3r4y/embedme#fix-language-extension-parser_dist",
-    "vite": "^3.2.3"
+    "vite": "^8.4.4"
   },
   "dependencies": {
-    "highlight.js": "^11.6.0",
-    "reveal.js": "^4.4.0"
+    "highlight.js": "^11.13.0",
+    "reveal.js": "^6.0.2"
   }
 }

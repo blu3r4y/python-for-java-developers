@@ -10,7 +10,7 @@ We use `npm` to manage our dependencies.
 
 ### Develop the presentation
 
-Embed code snippets into the content files with [EmbedMe](https://www.npmjs.com/package/embedme), then render the page with [Vite](https://vitejs.dev/).
+Embed code snippets into the content files (see `slides/embed.mjs`), then render the page with [Vite](https://vitejs.dev/).
 Source code changes are automatically reflected in the browser.
 
     npm run embed
