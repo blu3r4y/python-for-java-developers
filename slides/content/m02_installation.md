@@ -4,7 +4,7 @@
 
 <!-- .element: class="headline" -->
 
-Go to [python.org](https://www.python.org/) and install the 64-bit version of Python 3.8 or newer.
+Go to [python.org](https://www.python.org/) and install the latest version of Python (3.12 or newer).
 
 🚫 **Do NOT use Python 2.7 or older anymore!**
 

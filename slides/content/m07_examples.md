@@ -9,21 +9,18 @@
 <div class="sidebyside">
 
 ```java
-// ./java/M07_BasicControlFlow.java#L3-L17
+// ./java/M07_BasicControlFlow.java#L3-L14
 
 int x = 0;
 
 switch (x) {
-    case 0:
+    case 0 ->
         System.out.println("The value is 0");
-        break;
-    case 1:
+    case 1 ->
         System.out.println("The value is 1");
-        break;
-    case 2:
+    case 2 ->
         System.out.println("The value is 2");
-        break;
-    default:
+    default ->
         System.out.println("The value is something else");
 }
 ```
@@ -33,14 +30,15 @@ switch (x) {
 
 x = 0
 
-if x == 0:
-    print("The value is 0")
-elif x == 1:
-    print("The value is 1")
-elif x == 2:
-    print("The value is 2")
-else:
-    print("The value is something else")
+match x:
+    case 0:
+        print("The value is 0")
+    case 1:
+        print("The value is 1")
+    case 2:
+        print("The value is 2")
+    case _:
+        print("The value is something else")
 
 ```
 
@@ -50,9 +48,9 @@ else:
 
 ### What do we notice here?
 
-- Python has no `switch` expression, you have to make a cascade of `if` / `elif` / `else` statements \*
-
-<small>\* Actually, if you are using **Python 3.10** or newer, there are the new `match` and `case` statements now.</small>
+- Python uses `match` / `case` like Java's arrow-style `switch`
+- `case _` matches anything, like `default` in Java
+- Simple checks are often still written as a cascade of `if` / `elif` / `else` statements
 
 </div>
 

@@ -3,16 +3,13 @@ class BasicControlFlow {
         int x = 0;
 
         switch (x) {
-            case 0:
+            case 0 ->
                 System.out.println("The value is 0");
-                break;
-            case 1:
+            case 1 ->
                 System.out.println("The value is 1");
-                break;
-            case 2:
+            case 2 ->
                 System.out.println("The value is 2");
-                break;
-            default:
+            default ->
                 System.out.println("The value is something else");
         }
     }
