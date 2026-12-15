@@ -1,3 +1,5 @@
+import inout.Out;
+
 class MaximumValue {
     public static void main(String[] args) {
         int[] numbers = {1, -10, 0, -5, -1000, 100, 7};
@@ -10,6 +12,6 @@ class MaximumValue {
             }
         }
 
-        System.out.println("The maximum value is " + maximum);
+        Out.println("The maximum value is " + maximum);
     }
 }

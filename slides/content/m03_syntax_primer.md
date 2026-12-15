@@ -7,7 +7,7 @@
 <div class="sidebyside">
 
 ```java
-// ./java/M03_MaximumValue.java#L3-L13
+// ./java/M03_MaximumValue.java#L5-L15
 
 int[] numbers = {1, -10, 0, -5, -1000, 100, 7};
 
@@ -19,7 +19,7 @@ for (int number : numbers) {
     }
 }
 
-System.out.println("The maximum value is " + maximum);
+Out.println("The maximum value is " + maximum);
 ```
 
 ```py
