@@ -10,7 +10,7 @@ We use `npm` to manage our dependencies.
 
 ### Develop the presentation
 
-Embed code snippets into the content files (see `slides/embed.mjs`), then render the page with [Vite](https://vitejs.dev/).
+Embed code snippets into the content files (see `slides/embed.mjs`), then render the page with [Vite](https://vite.dev/).
 Source code changes are automatically reflected in the browser.
 
     npm run embed
@@ -33,6 +33,6 @@ If you have [Pandoc](https://pandoc.org/) installed, you can directly use the sc
 
 Alternatively, you can utilize a small Docker container to build the excerpt.
 
-    docker run --rm -v "$(pwd)/slides:/data" --entrypoint "./excerpt.sh" pandoc/core:2.19.2
+    docker run --rm -v "$(pwd)/slides:/data" --entrypoint "./excerpt.sh" pandoc/core:3.14
 
 Find the final excerpt at `./slides/dist/excerpt.html`.

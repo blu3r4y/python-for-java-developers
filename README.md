@@ -4,7 +4,7 @@
 [![Excerpt](https://img.shields.io/website?label=excerpt&logo=github&up_message=click&url=https%3A%2F%2Fblu3r4y.github.io%2Fpython-for-java-developers%2Fexcerpt.html)](https://blu3r4y.github.io/python-for-java-developers/excerpt.html)
 [![PDF](https://img.shields.io/website?label=pdf&logo=adobeacrobatreader&up_message=click&url=https%3A%2F%2Fblu3r4y.github.io%2Fpython-for-java-developers%2F%3Fprint-pdf)](https://blu3r4y.github.io/python-for-java-developers/?print-pdf)
 [![Slides](https://img.shields.io/website?label=slides&logo=github&up_message=click&url=https%3A%2F%2Fblu3r4y.github.io%2Fpython-for-java-developers%2F)](https://blu3r4y.github.io/python-for-java-developers/)
-[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-yellow)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+[![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-yellow)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 If you are a Java developer and want to get a quick glance at Python, this course is for you.
 
@@ -19,7 +19,7 @@ If you would like to have PDF slides, press the PDF button and head to your prin
 
 If you want to play around with the code snippets in a Jupyter notebook, do one of the following.
 
-### Option A: Open a JupyerLab environment with Binder (recommended)
+### Option A: Open a JupyterLab environment with Binder (recommended)
 
 **Click the Binder button** above to launch a pre-configured JupyterLab instance in your browser.
 
@@ -27,9 +27,12 @@ If you want to play around with the code snippets in a Jupyter notebook, do one 
 
 ### Option B: Install and run Python on your computer (local setup)
 
-[Install Python](https://www.python.org/) locally, check-out this repository, install the dependencies and start a JupyterLab instance.
+[Install Python](https://www.python.org/) locally, check-out this repository, create a virtual environment, install the dependencies and start a JupyterLab instance.
 
-    python -m pip install -r requirements.txt
-    python -m jupyter lab --notebook-dir .
+    python -m venv .venv
+    .venv/bin/python -m pip install -r requirements.txt
+    .venv/bin/python -m jupyter lab --notebook-dir .
+
+On Windows, use `.venv\Scripts\python` instead of `.venv/bin/python`.
 
 If you have [VS Code](https://code.visualstudio.com/), you can also open notebooks directly in there.
