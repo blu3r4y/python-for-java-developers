@@ -398,7 +398,6 @@ for price in prices:
         gross.append(price * 1.2)
 
 print(gross)
-
 ```
 
 </div>
