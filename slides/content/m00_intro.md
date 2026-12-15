@@ -3,7 +3,7 @@
 <!-- .element: class="headline" -->
 
 🧑 Mario Kahlhofer  
-📧 [mario.kahlhofer@dynatrace.com](mailto:mario.kahlhofer@dynatrace.com)  
+💼 [linkedin.com/in/mario-kahlhofer](https://www.linkedin.com/in/mario-kahlhofer/)  
 🌎 [github.com/blu3r4y/python-for-java-developers](https://github.com/blu3r4y/python-for-java-developers)
 
 ![xkcd Comic](images/python-xkcd.png) <!-- .element style="height: 20em;" -->
@@ -52,5 +52,4 @@
 ### Cheat Sheets
 
 - [gto76.github.io/python-cheatsheet](https://gto76.github.io/python-cheatsheet)
-- [pythoncheatsheet.org](https://www.pythoncheatsheet.org)
 - [pythonsheets.com](https://www.pythonsheets.com/)

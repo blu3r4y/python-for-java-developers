@@ -44,12 +44,14 @@ print("The maximum value is", maximum)
 ### What do we notice here?
 
 - There are no semicolons `;`
-- There are no types
+- There are no types \*
 - There are no braces `{ }` but blocks that are started by a colon `:`
 - There are no parentheses `( )` around the expressions
-- A list - one of many [**built-in types**](https://docs.python.org/3/library/stdtypes.html) in Python - is initialized with square brackets `[ ]`  
+- A list - one of many [**built-in types**](https://docs.python.org/3/builtins/stdtypes.html) in Python - is initialized with square brackets `[ ]`  
   ... actually, there are no arrays in Python
 - The `for` and `if` syntax is slightly different
 - Comments are written with the hashtag symbol `#`
+
+<small>\* Modern Java narrows the gap with `var`, `List.of(...)` and `record` - in this course, we stick to classic Java.</small>
 
 </div>

@@ -23,7 +23,7 @@ help(sorted)
 </div>
 <div class="fragment">
 
-Never forget the [**Zen of Python**](https://www.python.org/dev/peps/pep-0020/).
+Never forget the [**Zen of Python**](https://peps.python.org/pep-0020/).
 
 ```py
 import this

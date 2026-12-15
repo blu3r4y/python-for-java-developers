@@ -5,7 +5,7 @@
 <!-- .element: class="headline" -->
 
 We will only look into a few collection types of Python.  
-Find them all at [docs.python.org/3/library/stdtypes.html](https://docs.python.org/3/library/stdtypes.html)
+Find them all at [docs.python.org/3/builtins/stdtypes.html](https://docs.python.org/3/builtins/stdtypes.html)
 
 - **Lists and arrays** in Java ➡ are just `list` in Python (but, there is also `tuple`)
 - **Maps** in Java ➡ are `dict` in Python

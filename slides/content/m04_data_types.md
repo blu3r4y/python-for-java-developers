@@ -5,7 +5,7 @@
 <!-- .element: class="headline" -->
 
 We will only look into a few non-container data types of Python, which Java would call [**primitive types**](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html). \*  
-Find all "built-in types" at [docs.python.org/3/library/stdtypes.html](https://docs.python.org/3/library/stdtypes.html)
+Find all "built-in types" at [docs.python.org/3/builtins/stdtypes.html](https://docs.python.org/3/builtins/stdtypes.html)
 
 - Numeric Types
 - Text Types
@@ -53,7 +53,7 @@ ascii_symbol = 0x3f
 input_bitmask = 0b1011_1001
 ```
 
-<small>\* "Floating point numbers are usually implemented using `double` in C; information about the precision and internal representation of floating point numbers for the machine on which your program is running is available in `sys.float_info`" - see [docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex](https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex)</small>
+<small>\* "Floating point numbers are usually implemented using `double` in C; information about the precision and internal representation of floating point numbers for the machine on which your program is running is available in `sys.float_info`" - see [docs.python.org/3/builtins/stdtypes.html#numeric-types-int-float-complex](https://docs.python.org/3/builtins/stdtypes.html#numeric-types-int-float-complex)</small>
 
 ---
 
@@ -81,7 +81,7 @@ print("Adding one meter on that, we are at", min_milky_way_diameter_plus_one, "m
 
 ## Numeric Types 3/4: Mathematical Expressions
 
-Find them all at [docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex](https://docs.python.org/3/library/stdtypes.html#numeric-types-int-float-complex)
+Find them all at [docs.python.org/3/builtins/stdtypes.html#numeric-types-int-float-complex](https://docs.python.org/3/builtins/stdtypes.html#numeric-types-int-float-complex)
 
 ```py [|6-8|10-12|14-17|19-20|]
 # ./python/m04_mathematical_expressions.py
@@ -211,7 +211,7 @@ result = " ".join([a, b, c, d])
 
 </div>
 
-<small>\* The equivalent of a [`StringBuilder`](https://docs.oracle.com/javase/7/docs/api/java/lang/StringBuilder.html) in Java would be [`io.StringIO`](https://docs.python.org/3.9/library/io.html#io.StringIO) in Python.</small>
+<small>\* The equivalent of a [`StringBuilder`](https://docs.oracle.com/en/java/javase/27/docs/api/java.base/java/lang/StringBuilder.html) in Java would be [`io.StringIO`](https://docs.python.org/3/library/io.html#io.StringIO) in Python.</small>
 
 ---
 
@@ -234,7 +234,7 @@ print("not x =", not x)      # logical not
 ### Bitwise Expressions
 
 You can also perform binary computations with bitwise operators.  
-Find them all at [docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types](https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types)
+Find them all at [docs.python.org/3/builtins/stdtypes.html#bitwise-operations-on-integer-types](https://docs.python.org/3/builtins/stdtypes.html#bitwise-operations-on-integer-types)
 
 ```py
 # ./python/m04_bitwise_expressions.py

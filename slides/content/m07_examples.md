@@ -415,6 +415,6 @@ prices = [12.3, 5.2, 8.7, 1.2, 8.0]
 gross = [price * 1.2 for price in prices if price > 8]
 ```
 
-<small>\* Python offers a lot of features for functional programming, like [`map`](https://docs.python.org/3/library/functions.html#map) / [`filter`](https://docs.python.org/3/library/functions.html#filter) / [`reduce`](https://docs.python.org/3/library/functools.html#functools.reduce) / [`zip`](https://docs.python.org/3/library/functions.html#zip) / [`all`](https://docs.python.org/3/library/functions.html#all) / [`any`](https://docs.python.org/3/library/functions.html#any) / ...</small>
+<small>\* Python offers a lot of features for functional programming, like [`map`](https://docs.python.org/3/builtins/functions.html#map) / [`filter`](https://docs.python.org/3/builtins/functions.html#filter) / [`reduce`](https://docs.python.org/3/library/functools.html#functools.reduce) / [`zip`](https://docs.python.org/3/builtins/functions.html#zip) / [`all`](https://docs.python.org/3/builtins/functions.html#all) / [`any`](https://docs.python.org/3/builtins/functions.html#any) / ...</small>
 
 </div>

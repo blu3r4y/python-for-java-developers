@@ -6,23 +6,23 @@
 
 Go to [python.org](https://www.python.org/) and install the latest version of Python (3.12 or newer).
 
-🚫 **Do NOT use Python 2.7 or older anymore!**
+💡 **We recommend [uv](https://docs.astral.sh/uv/)**, a fast tool that installs Python and manages your packages and projects.
 
 ### Usage
 
 - `python` can be used from the command line directly
-- `pip` is the most popular package manager for Python, pulling packages from [pypi.org](http://pypi.org/)
+- `pip` is the standard package manager for Python, pulling packages from [pypi.org](https://pypi.org/)
+- `uv` does both in one go, e.g. `uv init`, then `uv add numpy` and `uv run main.py`
 
 The most popular IDEs are [IntelliJ PyCharm](https://www.jetbrains.com/pycharm/) or [Visual Studio Code](https://code.visualstudio.com/).
 
 <div class="fragment">
 
-### What is Anaconda?
+### What is conda?
 
-If you intend to use lots of scientific packages, you can install [Anaconda](https://www.anaconda.com/products/individual) or [Miniconda](https://docs.conda.io/en/latest/miniconda.html) as an alternative.
-`numpy` / `scipy` / `sympy` / `tensorflow` / ... usually work out of the box with Anaconda, especially on Windows.
-
-- `conda` is the package manager used by Anaconda, pulling packages from [anaconda.org](https://anaconda.org/anaconda/repo)
+Some courses, especially in data science and machine learning, use [conda](https://docs.conda.io/) environments instead.  
+We recommend the free [Miniforge](https://conda-forge.org/download/) installer, since Anaconda needs a paid license for larger organizations.  
+`numpy` / `scipy` / `torch` / ... also install fine with `pip` or `uv` nowadays.
 
 </div>
 
